@@ -20,4 +20,4 @@
 <img src="https://github.com/dontsovcmc/waterius/blob/master/files/step04.png" data-canonical-src="https://github.com/dontsovcmc/waterius/blob/master/files/step04.png" width="280"/> 
 
 ## Несколько ватериусов
-Для того, чтобы несколько Вотериусов отсылало в один проект данные, надо добавить в меню новое устройство: Devices - New device. Выбрать Wifi, ESP8266. Далее добавить виджеты и выбрать источник: устройство и пин
+Для того, чтобы несколько Ватериусов отсылало в один проект данные, надо добавить в меню новое устройство: Devices - New device. Выбрать Wifi, ESP8266. Далее добавить виджеты и выбрать источник: устройство и пин
