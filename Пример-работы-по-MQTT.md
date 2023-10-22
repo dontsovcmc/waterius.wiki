@@ -55,7 +55,11 @@ mqtt топик: waterius/12380568/
 
 # Данные
 
-С версии 0.11.0: По умолчанию данные прилетят в виде JSON (при включенном параметре discovery).
+С версии 0.11.0: По умолчанию данные прилетят в виде JSON (при включенном параметре discovery) в топик. (Например: "waterius/12380568/")
+
+```
+{"delta0":0,"delta1":0,"ch0":338.304,"ch1":535.966,"imp0":79,"imp1":109,"f0":10,"f1":10,"adc0":113,"adc1":114,"serial0":"","serial1":"","itype0":0,"itype1":0,"cname0":1,"cname1":0,"data_type0":1,"data_type1":0,"voltage":3.128,"voltage_low":true,"voltage_diff":0.21,"battery":0,"channel":12,"router_mac":"AA:AA:AA:00:00:00","rssi":-70,"mac":"E8AAAA:AA:AA:AA:AA","ip":"172.16.64.50","dhcp":true,"version":31,"version_esp":"0.11.9","esp_id":8686250,"freemem":37504,"timestamp":"2023-10-22T17:01:10+0000","waketime":10829,"period_min":1440,"setuptime":91781,"good":1,"boot":1,"resets":1,"mode":3,"setup_finished":4,"setup_started":5,"key":"AA","email":"AA@ya.ru","mqtt":true,"blynk":true,"ha":false}
+```
 Если параметр discovery выключен или версия прошивки <0.11.0, то данные отправятся в виде отдельных топиков:
 ```
 waterius/12380568/good 1
